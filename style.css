@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wildberries Style Premium Cards</title>
+<style>
+/* ======================
+   GLOBAL STYLES
+====================== */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f0f4ff, #f7f7f7);
+  color: #333;
+  padding: 20px;
+}
+
+/* ======================
+   HEADER
+====================== */
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header .logo {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #6c63ff;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin-top: 5px;
+  font-size: 1rem;
+  color: #555;
+  font-weight: 500;
+}
+
+/* ======================
+   HORIZONTAL SCROLL CARDS
+====================== */
+.cards-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 15px;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  flex-wrap: nowrap;
+}
+
+.cards-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* ======================
+   CARD STYLE
+====================== */
+.card {
+  flex: 0 0 auto;
+  width: 180px;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08), 0 6px 6px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.15), 0 10px 10px rgba(0,0,0,0.08);
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card .info {
+  padding: 12px;
+}
+
+.card .info h3 {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 6px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.card:hover .info h3 {
+  color: #6c63ff;
+}
+
+.card .info p {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+/* ======================
+   BUTTONS
+====================== */
+.button {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 12px;
+  background: linear-gradient(45deg, #6c63ff, #9b8aff);
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(108, 99, 255, 0.3);
+}
+
+.button:hover {
+  background: linear-gradient(45deg, #8b7fff, #b39bff);
+  transform: scale(1.1) translateY(-2px);
+}
+
+/* ======================
+   FOOTER
+====================== */
+footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #999;
+  font-size: 0.85rem;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+@media (max-width: 600px) {
+  .card {
+    width: 150px;
+  }
+  .card img {
+    height: 120px;
+  }
+}
+
+@media (max-width: 400px) {
+  .card {
+    width: 130px;
+  }
+  .card img {
+    height: 100px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Wildberries Premium</div>
+  <p>Գեղեցիկ, սահուն swipe-ով քարտեր</p>
+</header>
+
+<section class="cards-container">
+  <div class="card">
+    <img src="https://picsum.photos/180/140?random=1" alt="Product 1">
+    <div class="info">
+      <h3>Ապրանք 1</h3>
+      <p>Նորաձև ու թեթև դիզայն</p>
+      <a href="#" class="button">Գնել</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://picsum.photos/180/140?random=2" alt="Product 2">
+    <div class="info">
+      <h3>Ապրանք 2</h3>
+      <p>Գեղեցիկ գույներ և հարմարավետություն</p>
+      <a href="#" class="button">Գնել</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://picsum.photos/180/140?random=3" alt="Product 3">
+    <div class="info">
+      <h3>Ապրանք 3</h3>
+      <p>Վստահելի և բարձրորակ նյութեր</p>
+      <a href="#" class="button">Գնել</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://picsum.photos/180/140?random=4" alt="Product 4">
+    <div class="info">
+      <h3>Ապրանք 4</h3>
+      <p>Գործնական և մինիմալիստիկ ոճ</p>
+      <a href="#" class="button">Գնել</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://picsum.photos/180/140?random=5" alt="Product 5">
+    <div class="info">
+      <h3>Ապրանք 5</h3>
+      <p>Փափուկ և հաճելի շփում</p>
+      <a href="#" class="button">Գնել</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Wildberries Premium Demo
+</footer>
+
+</body>
+</html>

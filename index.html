@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Shop </title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 50px;
+  color: #eee;
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #5a5a5a, #8a8a8a);
+}
+
+/* SPARKLE PARTICLES */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px) repeat;
+  background-size: 30px 30px;
+  z-index: -3;
+  animation: sparkle 15s linear infinite;
+}
+
+@keyframes sparkle {
+  0% { background-position: 0 0; }
+  50% { background-position: 100px 50px; }
+  100% { background-position: 0 0; }
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+header .logo {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #ddd;
+}
+
+header p {
+  margin-top: 12px;
+  font-size: 1.3rem;
+  color: #ccc;
+}
+
+/* CARDS CONTAINER */
+.cards-container {
+  display: flex;
+  gap: 40px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+  scroll-behavior: smooth;
+  perspective: 2200px;
+  position: relative;
+  z-index: 1;
+}
+
+.cards-container::-webkit-scrollbar {
+  height: 12px;
+}
+
+.cards-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+/* CARD STYLE */
+.card {
+  flex: 0 0 auto;
+  width: 350px;
+  border-radius: 25px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  transform-style: preserve-3d;
+  cursor: pointer;
+  position: relative;
+  background: none;
+  box-shadow: none;
+}
+
+.card img {
+  width: 70%;
+  height: 302px;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+  border-radius: 25px;
+}
+
+.card:hover img {
+  transform: scale(1.08);
+}
+
+/* INFO SECTION */
+.card .info {
+  padding: 15px;
+}
+
+.card .info h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #eee;
+  margin-bottom: 8px;
+}
+
+.card .info p {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+/* PRICE STYLE */
+.price {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.price .old {
+  text-decoration: line-through;
+  margin-right: 10px;
+  color: #aaa; /* մոխրագույն հին գնի համար */
+}
+
+.price .new {
+  font-weight: 700;
+  color: #e63946; /* կարմիր նոր գնի համար */
+}
+
+/* BUTTON STYLE */
+.button {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 50px;
+  background: linear-gradient(45deg, #666, #888);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.35s ease;
+}
+
+.button:hover {
+  transform: scale(1.12) translateY(-3px);
+  background: linear-gradient(45deg, #777, #aaa);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin-top: 60px;
+  color: #ccc;
+  font-size: 0.95rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    width: 90%;
+  }
+  .card img {
+    height: 300px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Online Shop </div>
+  <p>Cheap and quality</p>
+</header>
+
+<section class="cards-container">
+  <div class="card">
+    <img src="https://basket-19.wbcontent.net/vol3222/part322286/322286524/images/big/1.webp" alt="Product 1">
+    <div class="info">
+      <h3>Духи для мужчин подарочный набор пробников
+</h3>
+      <p></p>
+      <div class="price">
+        <span class="old">2950֏</span>
+        <span class="new">2000֏</span>
+      </div>
+      <a href="https://www.instagram.com/o__online_shop/#" target="_blank" class="button">Գնել</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://basket-30.wbcontent.net/vol6046/part604689/604689548/images/big/2.webp" alt="Product 2">
+    <div class="info">
+      <h3>Духи мужские Versace Eros 100мл</h3>
+      <p></p>
+      <div class="price">
+        <span class="old">12,000֏</span>
+        <span class="new">10,000֏</span>
+      </div>
+      <a href="https://www.instagram.com/o__online_shop/#" target="_blank" class="button">Գնել</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://basket-01.wbcontent.net/vol130/part13011/13011153/images/big/1.webp" alt="Product 3">
+    <div class="info">
+      <h3>Духи мужские стойкие BOSS CLUB Сigar 100 мл.</h3>
+      <p></p>
+      <div class="price">
+        <span class="old">8500֏</span>
+        <span class="new">6000֏</span>
+      </div>
+      <a href="https://www.instagram.com/o__online_shop/#" target="_blank" class="button">Գնել</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://basket-10.wbcontent.net/vol1522/part152237/152237177/images/big/2.webp" alt="Product 4">
+    <div class="info">
+      <h3>Стойкие духи Chevalier Tobacco 100 </h3>
+      <p></p>
+      <div class="price">
+        <span class="old">6350֏</span>
+        <span class="new">4000֏</span>
+      </div>
+      <a href="https://www.instagram.com/o__online_shop/#" target="_blank" class="button">Գնել</a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="https://basket-29.wbcontent.net/vol5729/part572963/572963307/images/big/1.webp" alt="Product 5">
+    <div class="info">
+      <h3>Духи масляные Bleu De Chanel 30 мл мужские стойкие
+</h3>
+      <p></p>
+      <div class="price">
+        <span class="old">7000֏</span>
+        <span class="new">5000֏</span>
+      </div>
+      <a href="https://www.instagram.com/o__online_shop/#" target="_blank" class="button">Գնել</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Online Shop 
+</footer>
+
+<script>
+// 3D CARD HOVER EFFECT
+const cards = document.querySelectorAll('.card');
+
+cards.forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const rect = card.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+    const centerX = rect.width / 2;
+    const centerY = rect.height / 2;
+    const rotateX = ((y - centerY) / centerY) * 12;
+    const rotateY = ((x - centerX) / centerX) * 12;
+    card.style.transform = `rotateX(${-rotateX}deg) rotateY(${rotateY}deg) scale(1.1)`;
+  });
+
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = 'rotateX(0) rotateY(0) scale(1)';
+  });
+});
+</script>
+
+</body>
+</html>
